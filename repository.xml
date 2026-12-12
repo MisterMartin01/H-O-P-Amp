@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extensions><plugins><plugin name="HeritageTransistor" version="1.0.0" minTarget="9.0" maxTarget="*"><title>Heritage Transistor</title><desc>Standalone Heritage solid-state preamp, 20 op-amp voicings and EQ.</desc><creator>Soundfield for Lyrion</creator><url>https://raw.githubusercontent.com/MisterMartin01/HeritageTransistor/main/HeritageTransistor-1.0.0.zip</url><sha>263c4b94230474210bd8d268363a5f99d4eb647d</sha><link>https://github.com/MisterMartin01/HeritageTransistor</link></plugin></plugins></extensions>
